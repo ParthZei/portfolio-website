@@ -26,10 +26,10 @@ export default function Home() {
       <section className="min-h-[80vh] flex flex-col justify-center items-center">
         <div className="max-w-[1200px] mx-auto px-12 py-32 flex flex-col items-center">
           <h1 className="text-6xl font-semibold tracking-tight text-black max-w-2xl text-center" style={{ lineHeight: 1.1 }}>
-            Designed to make sense.
+            Designing for industries where trust is earned, not assumed.
           </h1>
           <p className="mt-8 text-lg text-[#4E545F] max-w-md leading-relaxed text-center">
-            Turning complex, trust-sensitive products into experiences people actually want to use.
+            Turning complex products into experiences people actually trust. Across insurtech, healthtech, fintech, and travel tech, with AI integrated into how I research, design, and build.
           </p>
         </div>
       </section>
