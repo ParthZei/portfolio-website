@@ -26,7 +26,7 @@ export default function Nav() {
             About
           </a>
           <a
-            href="https://drive.google.com/file/d/1W_4mVkYewaqAWrMFjY3vz5R9X8XLhpRK/view?usp=sharing"
+            href="https://drive.google.com/file/d/1GsFBauBCA1hnXkrT4pcENbRmO4r08NOn/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="font-normal text-[#4E545F] no-underline hover:underline"

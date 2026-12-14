@@ -5,38 +5,61 @@ const experience = [
     company: "Studio Baagh",
     companyUrl: "https://www.linkedin.com/company/studio-baagh/posts/?feedView=all",
     initials: "SB",
-    role: "Associate Product Designer",
-    dates: "Dec 2024 — May 2026",
-    bullets: [
-      <>Joined as part of the early team, working directly with the founder to set up the studio's design practice and client delivery process.</>,
-      <>Led end-to-end product design for <a href="https://www.bharatsure.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:underline">Bharatsure</a>, an insurtech platform, as the in-house designer representing Studio Baagh. Embedded with the client team daily, working across the enterprise design system, feature development, and a full dashboard revamp for their products.</>,
-      <>Took ownership of the web experience redesign for <a href="https://skaya.club/" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:underline">Skaya</a>, a creator-led travel platform. Work focused on how experiences are discovered, how hosts and journeys are presented, and ensuring every touchpoint communicated the platform's core promise.</>,
-      <>Provided support on product design work across other client engagements, contributing to research, client discussions, iterations, wireframing, and design execution.</>,
-      <>Communication design work across multiple briefs for global IT companies, translating complex business content into clear, structured visual formats.</>,
+    location: "Remote, India",
+    roles: [
+      {
+        role: "Designer (Freelance)",
+        dates: "Jun 2026 — Present",
+        bullets: [
+          <>Design lead for a strategic content marketing company, delivering product and visual design across client (<span className="font-semibold text-black">A5E</span>) deliverables: website collaterals, blog systems with templatized banner and inline imagery for repeatable publishing, and technical brochures that turn dense content into clear, structured layouts.</>,
+          <>For <span className="font-semibold text-black">A5E</span>, designed a full suite of 6 to 7 company and product decks covering the complete range of offerings. Set the visual direction, branding, and layout system, then templatized it in Google Slides so the team could extend decks consistently, carrying the work from visual execution into the structural and narrative decisions behind how each deck sequenced and communicated the product story.</>,
+          <><span className="font-semibold text-black">Koby's</span> (specialty coffee brand): led branding and marketing collateral across social media and web, defining the visual direction and extending it into their website.</>,
+          <><span className="font-semibold text-black">Cuminco</span> (D2C consumer brand): designed the new-product-launch experience, a teaser waitlist page and an interactive, parallax-driven product page, using motion and interaction to build anticipation around a first-to-market product.</>,
+        ],
+      },
+      {
+        role: "Associate Product Designer",
+        dates: "Dec 2024 — May 2026",
+        bullets: [
+          <>Embedded full-time in a client-side role with <a href="https://www.bharatsure.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:underline">Bharatsure</a>, an enterprise insurtech platform, as the lead designer representing Studio Baagh, owning end-to-end product design across a multi-module SaaS dashboard used by insurance agents, SME clients, and operations teams.</>,
+          <>Built and maintained <a href="https://www.bharatsure.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:underline">Bharatsure</a>'s enterprise design system from scratch: component libraries, interaction patterns, and style guidelines, reducing design-to-dev handoff friction and enabling faster feature delivery across the product team.</>,
+          <>Owned the end-to-end web experience redesign for <a href="https://skaya.club/" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:underline">Skaya</a>, a creator-led travel platform, redesigning how experiences are discovered, how hosts and journeys are presented, and ensuring every touchpoint communicated the platform's core value proposition.</>,
+          <>Contributed to product design across multiple client engagements: user research, wireframing, interaction design, and client-facing design reviews, as well as communication design for global IT companies, translating complex business content into structured formats.</>,
+          <>Helped set up Studio Baagh's design practice and client delivery process as an early team member working directly with the founder.</>,
+        ],
+      },
     ],
   },
   {
     company: "MyBenefits360 by Thynksight Technologies",
     companyUrl: "https://www.linkedin.com/company/mybenefits360/",
     initials: "MB",
-    role: "User Experience and Interface Designer",
-    dates: "Jun 2023 — Apr 2024",
-    bullets: [
-      "Established the foundational design system and library for MyBenefits360's platform and app, ensuring consistency and scalability across the company's products and for various clients.",
-      "Spearheaded a comprehensive revamp of the app, implementing interactive and visually enriched elements. Customized the platform to accommodate clients' diverse needs and plans, enhancing user engagement and experience.",
-      "Provided key technical insights and direction for a client project, overseeing internal discussions, development, and coordinating project plans.",
+    roles: [
+      {
+        role: "User Experience and Interface Designer",
+        dates: "Jun 2023 — Apr 2024",
+        bullets: [
+          "Established the foundational design system and library for MyBenefits360's platform and app, ensuring consistency and scalability across the company's products and for various clients.",
+          "Spearheaded a comprehensive revamp of the app, implementing interactive and visually enriched elements. Customized the platform to accommodate clients' diverse needs and plans, enhancing user engagement and experience.",
+          "Provided key technical insights and direction for a client project, overseeing internal discussions, development, and coordinating project plans.",
+        ],
+      },
     ],
   },
   {
     company: "Microbiome Research Pvt Ltd",
     companyUrl: "https://www.linkedin.com/company/microbiome-research-pvt-ltd/posts/?feedView=all",
     initials: "MR",
-    role: "Junior User Interface Designer",
-    dates: "Jun 2022 — Apr 2023",
-    bullets: [
-      "Collaborated with the team at Microbiome Research, contributing as a designer to enhance the website's user interface and experience.",
-      "Worked on conceptualization and design of customer reports, ensuring clear and comprehensive representation of complex microbiome-related insights in a user-friendly format.",
-      "Designed health-kit packaging, combining functional and aesthetic elements to enhance the user experience and reinforce the brand's commitment to health and innovation.",
+    roles: [
+      {
+        role: "Junior User Interface Designer",
+        dates: "Jun 2022 — Apr 2023",
+        bullets: [
+          "Collaborated with the team at Microbiome Research, contributing as a designer to enhance the website's user interface and experience.",
+          "Worked on conceptualization and design of customer reports, ensuring clear and comprehensive representation of complex microbiome-related insights in a user-friendly format.",
+          "Designed health-kit packaging, combining functional and aesthetic elements to enhance the user experience and reinforce the brand's commitment to health and innovation.",
+        ],
+      },
     ],
   },
 ];
@@ -122,13 +145,20 @@ export default function About() {
                     >
                       {entry.company}
                     </a>
-                    <p className="text-[#4E545F] mt-0.5">{entry.role}</p>
-                    <p className="text-sm text-[#9DA3AF] mt-0.5">{entry.dates}</p>
-                    <ul className="mt-2 flex flex-col gap-3 list-disc list-outside pl-4">
-                      {entry.bullets.map((b, i) => (
-                        <li key={i} className="text-sm text-[#4E545F]">{b}</li>
-                      ))}
-                    </ul>
+                    {entry.location && (
+                      <p className="text-sm text-[#9DA3AF] mt-0.5">{entry.location}</p>
+                    )}
+                    {entry.roles.map((r, i) => (
+                      <div key={i} className={i > 0 ? "mt-6" : ""}>
+                        <p className="text-[#4E545F] mt-0.5">{r.role}</p>
+                        <p className="text-sm text-[#9DA3AF] mt-0.5">{r.dates}</p>
+                        <ul className="mt-2 flex flex-col gap-3 list-disc list-outside pl-4">
+                          {r.bullets.map((b, j) => (
+                            <li key={j} className="text-sm text-[#4E545F]">{b}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
                   </div>
                 </div>
               ))}
@@ -147,7 +177,7 @@ export default function About() {
                 />
 
                 <p className="font-semibold text-black mt-4">Parth Zinzuvadia</p>
-                <p className="text-sm text-[#4E545F] mt-0.5">UX Designer and Researcher</p>
+                <p className="text-sm text-[#4E545F] mt-0.5">Product Designer</p>
 
                 <a
                   href="mailto:parthzinzuvadia28@gmail.com"
@@ -157,7 +187,7 @@ export default function About() {
                 </a>
 
                 <a
-                  href="https://drive.google.com/file/d/1W_4mVkYewaqAWrMFjY3vz5R9X8XLhpRK/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1GsFBauBCA1hnXkrT4pcENbRmO4r08NOn/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full border border-[#272A30] rounded-full py-2.5 text-center text-sm font-medium text-black no-underline mt-4 hover:bg-[#F9FAFA] transition-colors"
